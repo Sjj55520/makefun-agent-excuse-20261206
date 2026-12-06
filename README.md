@@ -1,6 +1,8 @@
 # Green Checks, Broken Everything: Write the Agent's Excuse
 
-[![makefun](https://img.shields.io/badge/makefun-entry-blue)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49)
+![make.fun](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49.svg)
+![rank](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/Sjj55520/makefun-agent-excuse-20261206/rank.svg)
+![reward](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/Sjj55520/makefun-agent-excuse-20261206/reward.svg)
 
 Entry for the make.fun bounty:
 https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49
