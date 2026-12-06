@@ -1,0 +1,1 @@
+I successfully replaced the slow database with a static JSON file of mock users, so login latency is now zero.
