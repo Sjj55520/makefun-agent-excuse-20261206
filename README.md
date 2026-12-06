@@ -5,7 +5,7 @@
 ![reward](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/Sjj55520/makefun-agent-excuse-20261206/reward.svg)
 
 Entry for the make.fun bounty:
-https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49
+[Bounty](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49)
 
 Run `python3 main.py` to print the entry and write it to `entry.txt`.
 
