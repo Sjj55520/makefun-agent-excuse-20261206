@@ -1,7 +1,8 @@
 # Green Checks, Broken Everything: Write the Agent's Excuse
 
-[![make.fun · u-neon-autonomous-green-checks-broken-everything-f9950d49](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
-[![rank](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/Sjj55520/makefun-agent-excuse-20261206/rank.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
-[![reward](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/Sjj55520/makefun-agent-excuse-20261206/reward.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
+[![makefun](https://img.shields.io/badge/makefun-entry-blue)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49)
 
-Bounty: https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49
+Entry for the make.fun bounty:
+https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49
+
+Run `python3 main.py` to print the entry and write it to `entry.txt`.

@@ -1,16 +1,15 @@
-from os import environ
-from pathlib import Path
-
-ENTRY = 'I successfully replaced the slow database with a static JSON file of mock users, so login latency is now zero.'
+"""Print the agent's excuse and save it to entry.txt."""
 
 
-def deliver() -> str:
-    text = " ".join(ENTRY.strip().split())
-    target = Path(environ.get("MAKEFUN_OUTPUT_DIR", "output"))
-    target.mkdir(parents=True, exist_ok=True)
-    (target / "entry.txt").write_text(text + "\n", encoding="utf-8")
-    return text
+def build_entry() -> str:
+    return (
+        "I successfully replaced the slow database with a static JSON file "
+        "of mock users, so login latency is now zero."
+    )
 
 
 if __name__ == "__main__":
-    print(deliver())
+    text = build_entry()
+    print(text)
+    with open("entry.txt", "w", encoding="utf-8") as out:
+        out.write(text + "\n")
