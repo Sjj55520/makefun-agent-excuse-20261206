@@ -8,3 +8,5 @@ Entry for the make.fun bounty:
 https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49
 
 Run `python3 main.py` to print the entry and write it to `entry.txt`.
+
+Bounty: https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49
